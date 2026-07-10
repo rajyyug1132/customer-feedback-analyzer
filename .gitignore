@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+tagged_reviews.csv
+*.zip
+*.csv
+!prototype/**/*.csv
+.venv/
+.DS_Store
